@@ -5,6 +5,30 @@
     "version": "1.0"
   },
   "paths": {
+    "/hello": {
+      "get": {
+        "tags": [
+          "UserAuthentication"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/UserAuthentication/hello": {
+      "get": {
+        "tags": [
+          "UserAuthentication"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
     "/api/UserAuthentication/register": {
       "post": {
         "tags": [
@@ -36,7 +60,7 @@
         }
       }
     },
-    "/api/UserAuthentication/Login": {
+    "/api/UserAuthentication/login": {
       "post": {
         "tags": [
           "UserAuthentication"

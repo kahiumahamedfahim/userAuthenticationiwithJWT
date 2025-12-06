@@ -3,12 +3,36 @@
   "WorkspaceRootPath": "D:\\asp.net core\\asp.net core\\API Project\\userAuthenticationiwithJWT\\UserAuthentication\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{38E7999F-F073-4921-8E67-F214D26E0A6A}|UserAuthentication.csproj|d:\\asp.net core\\asp.net core\\api project\\userauthenticationiwithjwt\\userauthentication\\controllers\\userauthenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38E7999F-F073-4921-8E67-F214D26E0A6A}|UserAuthentication.csproj|solutionrelative:controllers\\userauthenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38E7999F-F073-4921-8E67-F214D26E0A6A}|UserAuthentication.csproj|d:\\asp.net core\\asp.net core\\api project\\userauthenticationiwithjwt\\userauthentication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38E7999F-F073-4921-8E67-F214D26E0A6A}|UserAuthentication.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38E7999F-F073-4921-8E67-F214D26E0A6A}|UserAuthentication.csproj|d:\\asp.net core\\asp.net core\\api project\\userauthenticationiwithjwt\\userauthentication\\models\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38E7999F-F073-4921-8E67-F214D26E0A6A}|UserAuthentication.csproj|solutionrelative:models\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{38E7999F-F073-4921-8E67-F214D26E0A6A}|UserAuthentication.csproj|d:\\asp.net core\\asp.net core\\api project\\userauthenticationiwithjwt\\userauthentication\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{38E7999F-F073-4921-8E67-F214D26E0A6A}|UserAuthentication.csproj|solutionrelative:services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{38E7999F-F073-4921-8E67-F214D26E0A6A}|UserAuthentication.csproj|d:\\asp.net core\\asp.net core\\api project\\userauthenticationiwithjwt\\userauthentication\\controllers\\userauthenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{38E7999F-F073-4921-8E67-F214D26E0A6A}|UserAuthentication.csproj|solutionrelative:controllers\\userauthenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{38E7999F-F073-4921-8E67-F214D26E0A6A}|UserAuthentication.csproj|d:\\asp.net core\\asp.net core\\api project\\userauthenticationiwithjwt\\userauthentication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{38E7999F-F073-4921-8E67-F214D26E0A6A}|UserAuthentication.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38E7999F-F073-4921-8E67-F214D26E0A6A}|UserAuthentication.csproj|d:\\asp.net core\\asp.net core\\api project\\userauthenticationiwithjwt\\userauthentication\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38E7999F-F073-4921-8E67-F214D26E0A6A}|UserAuthentication.csproj|solutionrelative:controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38E7999F-F073-4921-8E67-F214D26E0A6A}|UserAuthentication.csproj|d:\\asp.net core\\asp.net core\\api project\\userauthenticationiwithjwt\\userauthentication\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38E7999F-F073-4921-8E67-F214D26E0A6A}|UserAuthentication.csproj|solutionrelative:repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38E7999F-F073-4921-8E67-F214D26E0A6A}|UserAuthentication.csproj|d:\\asp.net core\\asp.net core\\api project\\userauthenticationiwithjwt\\userauthentication\\repository\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38E7999F-F073-4921-8E67-F214D26E0A6A}|UserAuthentication.csproj|solutionrelative:repository\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{38E7999F-F073-4921-8E67-F214D26E0A6A}|UserAuthentication.csproj|d:\\asp.net core\\asp.net core\\api project\\userauthenticationiwithjwt\\userauthentication\\dbcontext\\configurations\\userconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -17,26 +41,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{38E7999F-F073-4921-8E67-F214D26E0A6A}|UserAuthentication.csproj|d:\\asp.net core\\asp.net core\\api project\\userauthenticationiwithjwt\\userauthentication\\entity\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{38E7999F-F073-4921-8E67-F214D26E0A6A}|UserAuthentication.csproj|solutionrelative:entity\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{38E7999F-F073-4921-8E67-F214D26E0A6A}|UserAuthentication.csproj|d:\\asp.net core\\asp.net core\\api project\\userauthenticationiwithjwt\\userauthentication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{38E7999F-F073-4921-8E67-F214D26E0A6A}|UserAuthentication.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{38E7999F-F073-4921-8E67-F214D26E0A6A}|UserAuthentication.csproj|d:\\asp.net core\\asp.net core\\api project\\userauthenticationiwithjwt\\userauthentication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{38E7999F-F073-4921-8E67-F214D26E0A6A}|UserAuthentication.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{38E7999F-F073-4921-8E67-F214D26E0A6A}|UserAuthentication.csproj|d:\\asp.net core\\asp.net core\\api project\\userauthenticationiwithjwt\\userauthentication\\repository\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{38E7999F-F073-4921-8E67-F214D26E0A6A}|UserAuthentication.csproj|solutionrelative:repository\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{38E7999F-F073-4921-8E67-F214D26E0A6A}|UserAuthentication.csproj|d:\\asp.net core\\asp.net core\\api project\\userauthenticationiwithjwt\\userauthentication\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{38E7999F-F073-4921-8E67-F214D26E0A6A}|UserAuthentication.csproj|solutionrelative:repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{38E7999F-F073-4921-8E67-F214D26E0A6A}|UserAuthentication.csproj|d:\\asp.net core\\asp.net core\\api project\\userauthenticationiwithjwt\\userauthentication\\models\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{38E7999F-F073-4921-8E67-F214D26E0A6A}|UserAuthentication.csproj|solutionrelative:models\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{38E7999F-F073-4921-8E67-F214D26E0A6A}|UserAuthentication.csproj|d:\\asp.net core\\asp.net core\\api project\\userauthenticationiwithjwt\\userauthentication\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -49,10 +53,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{38E7999F-F073-4921-8E67-F214D26E0A6A}|UserAuthentication.csproj|d:\\asp.net core\\asp.net core\\api project\\userauthenticationiwithjwt\\userauthentication\\services\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{38E7999F-F073-4921-8E67-F214D26E0A6A}|UserAuthentication.csproj|solutionrelative:services\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{38E7999F-F073-4921-8E67-F214D26E0A6A}|UserAuthentication.csproj|d:\\asp.net core\\asp.net core\\api project\\userauthenticationiwithjwt\\userauthentication\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{38E7999F-F073-4921-8E67-F214D26E0A6A}|UserAuthentication.csproj|solutionrelative:controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{38E7999F-F073-4921-8E67-F214D26E0A6A}|UserAuthentication.csproj|d:\\asp.net core\\asp.net core\\api project\\userauthenticationiwithjwt\\userauthentication\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -74,7 +74,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -90,26 +90,26 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "UserAuthenticationController.cs",
               "DocumentMoniker": "D:\\asp.net core\\asp.net core\\API Project\\userAuthenticationiwithJWT\\UserAuthentication\\Controllers\\UserAuthenticationController.cs",
               "RelativeDocumentMoniker": "Controllers\\UserAuthenticationController.cs",
-              "ToolTip": "D:\\asp.net core\\asp.net core\\API Project\\userAuthenticationiwithJWT\\UserAuthentication\\Controllers\\UserAuthenticationController.cs",
-              "RelativeToolTip": "Controllers\\UserAuthenticationController.cs",
-              "ViewState": "AgIAACQAAAAAAAAAAAAwwC4AAAAPAAAAAAAAAA==",
+              "ToolTip": "D:\\asp.net core\\asp.net core\\API Project\\userAuthenticationiwithJWT\\UserAuthentication\\Controllers\\UserAuthenticationController.cs*",
+              "RelativeToolTip": "Controllers\\UserAuthenticationController.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-03T22:38:08.765Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 5,
               "Title": "WeatherForecastController.cs",
               "DocumentMoniker": "D:\\asp.net core\\asp.net core\\API Project\\userAuthenticationiwithJWT\\UserAuthentication\\Controllers\\WeatherForecastController.cs",
               "RelativeDocumentMoniker": "Controllers\\WeatherForecastController.cs",
               "ToolTip": "D:\\asp.net core\\asp.net core\\API Project\\userAuthenticationiwithJWT\\UserAuthentication\\Controllers\\WeatherForecastController.cs",
               "RelativeToolTip": "Controllers\\WeatherForecastController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABuAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAABuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-03T22:11:46.325Z",
               "EditorCaption": ""
@@ -124,8 +124,7 @@
               "RelativeToolTip": "WeatherForecast.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T19:37:05.784Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T19:37:05.784Z"
             },
             {
               "$type": "Document",
@@ -137,25 +136,24 @@
               "RelativeToolTip": "Properties\\launchSettings.json",
               "ViewState": "AgIAAAkAAAAAAAAAAAAAAAwAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-12-03T22:10:20.623Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T22:10:20.623Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "AuthService.cs",
               "DocumentMoniker": "D:\\asp.net core\\asp.net core\\API Project\\userAuthenticationiwithJWT\\UserAuthentication\\Services\\AuthService.cs",
               "RelativeDocumentMoniker": "Services\\AuthService.cs",
               "ToolTip": "D:\\asp.net core\\asp.net core\\API Project\\userAuthenticationiwithJWT\\UserAuthentication\\Services\\AuthService.cs",
               "RelativeToolTip": "Services\\AuthService.cs",
-              "ViewState": "AgIAAHUAAAAAAAAAAAAwwIMAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAAAFgAAAA5AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-03T19:50:12.962Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "IAuthService.cs",
               "DocumentMoniker": "D:\\asp.net core\\asp.net core\\API Project\\userAuthenticationiwithJWT\\UserAuthentication\\Services\\Interfaces\\IAuthService.cs",
               "RelativeDocumentMoniker": "Services\\Interfaces\\IAuthService.cs",
@@ -163,25 +161,24 @@
               "RelativeToolTip": "Services\\Interfaces\\IAuthService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T19:37:30.314Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T19:37:30.314Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 6,
               "Title": "UserRepository.cs",
               "DocumentMoniker": "D:\\asp.net core\\asp.net core\\API Project\\userAuthenticationiwithJWT\\UserAuthentication\\Repository\\UserRepository.cs",
               "RelativeDocumentMoniker": "Repository\\UserRepository.cs",
               "ToolTip": "D:\\asp.net core\\asp.net core\\API Project\\userAuthenticationiwithJWT\\UserAuthentication\\Repository\\UserRepository.cs",
               "RelativeToolTip": "Repository\\UserRepository.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAADwvzMAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-29T21:23:31.432Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "IUserRepository.cs",
               "DocumentMoniker": "D:\\asp.net core\\asp.net core\\API Project\\userAuthenticationiwithJWT\\UserAuthentication\\Repository\\IUserRepository.cs",
               "RelativeDocumentMoniker": "Repository\\IUserRepository.cs",
@@ -194,13 +191,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\asp.net core\\asp.net core\\API Project\\userAuthenticationiwithJWT\\UserAuthentication\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "D:\\asp.net core\\asp.net core\\API Project\\userAuthenticationiwithJWT\\UserAuthentication\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAADQAAAAAAAAAAAAgwEEAAAAYAAAAAAAAAA==",
+              "ToolTip": "D:\\asp.net core\\asp.net core\\API Project\\userAuthenticationiwithJWT\\UserAuthentication\\Program.cs*",
+              "RelativeToolTip": "Program.cs*",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAFEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-29T19:50:42.428Z",
               "EditorCaption": ""
@@ -213,14 +210,14 @@
               "RelativeDocumentMoniker": "appsettings.json",
               "ToolTip": "D:\\asp.net core\\asp.net core\\API Project\\userAuthenticationiwithJWT\\UserAuthentication\\appsettings.json",
               "RelativeToolTip": "appsettings.json",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAgwA0AAAAEAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2025-11-29T19:50:06.195Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 8,
               "Title": "UserConfiguration.cs",
               "DocumentMoniker": "D:\\asp.net core\\asp.net core\\API Project\\userAuthenticationiwithJWT\\UserAuthentication\\DBContext\\Configurations\\UserConfiguration.cs",
               "RelativeDocumentMoniker": "DBContext\\Configurations\\UserConfiguration.cs",
@@ -228,12 +225,11 @@
               "RelativeToolTip": "DBContext\\Configurations\\UserConfiguration.cs",
               "ViewState": "AgIAABYAAAAAAAAAAAAiwBAAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-29T19:40:42.498Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-29T19:40:42.498Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "D:\\asp.net core\\asp.net core\\API Project\\userAuthenticationiwithJWT\\UserAuthentication\\DBContext\\AppDbContext.cs",
               "RelativeDocumentMoniker": "DBContext\\AppDbContext.cs",
@@ -241,12 +237,11 @@
               "RelativeToolTip": "DBContext\\AppDbContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-29T19:37:59.93Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-29T19:37:59.93Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "LoginViewModel.cs",
               "DocumentMoniker": "D:\\asp.net core\\asp.net core\\API Project\\userAuthenticationiwithJWT\\UserAuthentication\\Models\\LoginViewModel.cs",
               "RelativeDocumentMoniker": "Models\\LoginViewModel.cs",
@@ -254,12 +249,11 @@
               "RelativeToolTip": "Models\\LoginViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-29T19:30:56.667Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-29T19:30:56.667Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 2,
               "Title": "RegisterViewModel.cs",
               "DocumentMoniker": "D:\\asp.net core\\asp.net core\\API Project\\userAuthenticationiwithJWT\\UserAuthentication\\Models\\RegisterViewModel.cs",
               "RelativeDocumentMoniker": "Models\\RegisterViewModel.cs",
@@ -280,12 +274,11 @@
               "RelativeToolTip": "UserAuthentication.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-11-29T19:27:59.552Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-29T19:27:59.552Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 9,
               "Title": "User.cs",
               "DocumentMoniker": "D:\\asp.net core\\asp.net core\\API Project\\userAuthenticationiwithJWT\\UserAuthentication\\Entity\\User.cs",
               "RelativeDocumentMoniker": "Entity\\User.cs",
@@ -293,8 +286,7 @@
               "RelativeToolTip": "Entity\\User.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-29T19:23:45.452Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-29T19:23:45.452Z"
             }
           ]
         }

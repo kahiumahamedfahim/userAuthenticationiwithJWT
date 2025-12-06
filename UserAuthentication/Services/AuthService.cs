@@ -23,7 +23,7 @@ namespace UserAuthentication.Services
             _config = config;
         }
 
-        // ✅ REGISTER
+        // 
         public async Task<string> RegisterAsync(RegisterViewModel model)
         {
             if (string.IsNullOrWhiteSpace(model.UserId))
@@ -93,12 +93,11 @@ namespace UserAuthentication.Services
                 return "Invalid UserId or Password";
             }
 
-            // ✅ Only here token will be generated
+            //  Only here token will be generated
             var token = CreateToken(user);
             return token;
         }
 
-        // ✅ JWT TOKEN CREATION (SAFE)
         private string CreateToken(User user)
         {
             var claims = new List<Claim>
@@ -118,8 +117,8 @@ namespace UserAuthentication.Services
             var creds = new SigningCredentials(key, SecurityAlgorithms.HmacSha512);
 
             var jwtToken = new JwtSecurityToken(
-                issuer: issuer,
-                audience: audience,
+                issuer: _config.GetValue<string>("AppSettings:Issuer"),
+                audience: _config.GetValue<string>("AppSettings:Audience"),
                 claims: claims,
                 expires: DateTime.UtcNow.AddDays(1),
                 signingCredentials: creds
